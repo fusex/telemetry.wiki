@@ -2,7 +2,7 @@
 
 ## dependencies:
 
-1. arduino 1.5.
+1. arduino 1.5 or above
 2. picoterm
 3. Gnu Make
 
